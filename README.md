@@ -3,7 +3,7 @@
 
 ### Olá, eu sou o Guilherme 👋
 
-Engenheiro de software com **6 anos de back-end em Java** (Spring Boot, Kafka, RabbitMQ, APIs e integrações) e pós-graduação em **Engenharia de IA**. Hoje construo **aplicações com LLM**: RAG, agentes com LangGraph, servidores MCP e times de agentes com Claude Code, sempre com testes e cuidado com segurança.
+Engenheiro de software com **5+ anos de back-end em Java** (Spring Boot, Kafka, RabbitMQ, APIs e integrações), cursando pós-graduação em **Engenharia de Software em IA Aplicada** (conclusão prevista em jul/2027). Hoje construo **aplicações com LLM**: RAG, agentes com LangGraph, servidores MCP e times de agentes com Claude Code, sempre com testes e cuidado com segurança.
 
 **Stack:** Java · Spring Boot · Python · FastAPI · TypeScript · Node.js · PostgreSQL/pgvector · Neo4j · LangGraph · MCP · Claude Code
 
@@ -39,7 +39,7 @@ Engenheiro de software com **6 anos de back-end em Java** (Spring Boot, Kafka, R
 
 ### Hi, I'm Guilherme 👋
 
-Software engineer with **6 years of Java back-end experience** (Spring Boot, Kafka, RabbitMQ, APIs and integrations) and a postgraduate degree in **AI Engineering**. I build **LLM applications**: RAG, LangGraph agents, MCP servers and Claude Code agent teams, always with tests and security in mind.
+Software engineer with **5+ years of Java back-end experience** (Spring Boot, Kafka, RabbitMQ, APIs and integrations), currently pursuing a postgraduate specialization in **Applied AI Software Engineering** (expected Jul 2027). I build **LLM applications**: RAG, LangGraph agents, MCP servers and Claude Code agent teams, always with tests and security in mind.
 
 **Stack:** Java · Spring Boot · Python · FastAPI · TypeScript · Node.js · PostgreSQL/pgvector · Neo4j · LangGraph · MCP · Claude Code
 
